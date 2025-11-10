@@ -1,0 +1,5 @@
+{
+  "name": "Analisador de Ritmo 4K",
+  "description": "Uma calculadora para determinar a média de setas por segundo, minuto e hora em jogos de ritmo de 4 teclas (4k), com base no total de setas e na duração da partida.",
+  "requestFramePermissions": []
+}
